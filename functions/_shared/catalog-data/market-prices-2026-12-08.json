@@ -1,0 +1,27 @@
+[
+ {
+  "pid": "1601142020842729472",
+  "sku": "CJYD1633744",
+  "name": "Smykkeskrin i fløyel",
+  "priceNok": 449,
+  "supplierCostMaxUsd": 14.0371,
+  "fallbackFreightUsd": 15,
+  "landedCostNok": 313.6,
+  "netAfterMvaFeesNok": 345.73,
+  "profitNokNoShipping": 32.13,
+  "certificateRequired": false,
+  "competitors": [
+   {
+    "shop": "Senna Mode smykkeskrin Amylin fløyel",
+    "priceNok": 477,
+    "url": "https://www.sennamode.com/products/smykkeskrin-med-3-skuffer-og-luksuriost-floyelsinnredning-amylin"
+   },
+   {
+    "shop": "Fashiongirl UNIQ XL smykkeskrin grønn",
+    "priceNok": 599,
+    "url": "https://www.fashiongirl.no/shop/uniq-xl-smykkeskrin-5465p.html"
+   }
+  ],
+  "checked": "2026-12-08"
+ }
+]
