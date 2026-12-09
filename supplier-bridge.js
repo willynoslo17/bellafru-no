@@ -48,7 +48,7 @@
   /* 2026-12-08: Willy approved publishing Bellafru's 19 EU-printed Printify products with the store's own design, INCLUDING the mugs. Printify is on, but only for the ids in PRINTIFY_ALLOW. */
   const SOURCE_ORDER = ["cj", "printify"];
   /* Explicit allow-list (08.12): EU print location only (Germany / Czech Republic). Any other Printify item (e.g. unpriced rows) stays invisible. */
-  const PRINTIFY_ALLOW = new Set(["pfy-beauty-mug-std", "pfy-beauty-mug-two-pink", "pfy-beauty-tote", "pfy-beauty-poster-art", "pfy-beauty-poster-type", "pfy-beauty-journal", "pfy-beauty-sticker", "pfy-beauty-tee-white-s", "pfy-beauty-tee-white-m", "pfy-beauty-tee-white-l", "pfy-beauty-tee-white-xl", "pfy-beauty-crew-pink-s", "pfy-beauty-crew-pink-m", "pfy-beauty-crew-pink-l", "pfy-beauty-crew-pink-xl", "pfy-beauty-hoodie-pink-s", "pfy-beauty-hoodie-pink-m", "pfy-beauty-hoodie-pink-l", "pfy-beauty-hoodie-pink-xl"]);
+  const PRINTIFY_ALLOW = new Set(["pfy-suv-bellafru-alpaca-alce-1016", "pfy-suv-bellafru-alpaca-alce-1018", "pfy-suv-bellafru-alpaca-alce-145-s", "pfy-suv-bellafru-alpaca-alce-145-m", "pfy-suv-bellafru-alpaca-alce-145-l", "pfy-suv-bellafru-alpaca-alce-145-xl", "pfy-suv-bellafru-alpaca-alce-443", "pfy-suv-bellafru-alpaca-alce-475", "pfy-suv-bellafru-alpaca-alce-476", "pfy-suv-bellafru-alpaca-alce-49-s", "pfy-suv-bellafru-alpaca-alce-49-m", "pfy-suv-bellafru-alpaca-alce-49-l", "pfy-suv-bellafru-alpaca-alce-49-xl", "pfy-suv-bellafru-alpaca-alce-731", "pfy-suv-bellafru-alpaca-alce-77-s", "pfy-suv-bellafru-alpaca-alce-77-m", "pfy-suv-bellafru-alpaca-alce-77-l", "pfy-suv-bellafru-alpaca-alce-77-xl", "pfy-suv-bellafru-banderas-escandinavas-1016", "pfy-suv-bellafru-banderas-escandinavas-1018", "pfy-suv-bellafru-banderas-escandinavas-145-s", "pfy-suv-bellafru-banderas-escandinavas-145-m", "pfy-suv-bellafru-banderas-escandinavas-145-l", "pfy-suv-bellafru-banderas-escandinavas-145-xl", "pfy-suv-bellafru-banderas-escandinavas-443", "pfy-suv-bellafru-banderas-escandinavas-475", "pfy-suv-bellafru-banderas-escandinavas-476", "pfy-suv-bellafru-banderas-escandinavas-49-s", "pfy-suv-bellafru-banderas-escandinavas-49-m", "pfy-suv-bellafru-banderas-escandinavas-49-l", "pfy-suv-bellafru-banderas-escandinavas-49-xl", "pfy-suv-bellafru-banderas-escandinavas-731", "pfy-suv-bellafru-banderas-escandinavas-77-s", "pfy-suv-bellafru-banderas-escandinavas-77-m", "pfy-suv-bellafru-banderas-escandinavas-77-l", "pfy-suv-bellafru-banderas-escandinavas-77-xl", "pfy-suv-bellafru-navidad-1016", "pfy-suv-bellafru-navidad-1018", "pfy-suv-bellafru-navidad-145-s", "pfy-suv-bellafru-navidad-145-m", "pfy-suv-bellafru-navidad-145-l", "pfy-suv-bellafru-navidad-145-xl", "pfy-suv-bellafru-navidad-443", "pfy-suv-bellafru-navidad-475", "pfy-suv-bellafru-navidad-476", "pfy-suv-bellafru-navidad-49-s", "pfy-suv-bellafru-navidad-49-m", "pfy-suv-bellafru-navidad-49-l", "pfy-suv-bellafru-navidad-49-xl", "pfy-suv-bellafru-navidad-731", "pfy-suv-bellafru-navidad-77-s", "pfy-suv-bellafru-navidad-77-m", "pfy-suv-bellafru-navidad-77-l", "pfy-suv-bellafru-navidad-77-xl", "pfy-suv-bellafru-troll-1016", "pfy-suv-bellafru-troll-1018", "pfy-suv-bellafru-troll-145-s", "pfy-suv-bellafru-troll-145-m", "pfy-suv-bellafru-troll-145-l", "pfy-suv-bellafru-troll-145-xl", "pfy-suv-bellafru-troll-443", "pfy-suv-bellafru-troll-475", "pfy-suv-bellafru-troll-476", "pfy-suv-bellafru-troll-49-s", "pfy-suv-bellafru-troll-49-m", "pfy-suv-bellafru-troll-49-l", "pfy-suv-bellafru-troll-49-xl", "pfy-suv-bellafru-troll-731", "pfy-suv-bellafru-troll-77-s", "pfy-suv-bellafru-troll-77-m", "pfy-suv-bellafru-troll-77-l", "pfy-suv-bellafru-troll-77-xl", "pfy-suv-bellafru-vicuna-reno-1016", "pfy-suv-bellafru-vicuna-reno-1018", "pfy-suv-bellafru-vicuna-reno-145-s", "pfy-suv-bellafru-vicuna-reno-145-m", "pfy-suv-bellafru-vicuna-reno-145-l", "pfy-suv-bellafru-vicuna-reno-145-xl", "pfy-suv-bellafru-vicuna-reno-443", "pfy-suv-bellafru-vicuna-reno-475", "pfy-suv-bellafru-vicuna-reno-476", "pfy-suv-bellafru-vicuna-reno-49-s", "pfy-suv-bellafru-vicuna-reno-49-m", "pfy-suv-bellafru-vicuna-reno-49-l", "pfy-suv-bellafru-vicuna-reno-49-xl", "pfy-suv-bellafru-vicuna-reno-731", "pfy-suv-bellafru-vicuna-reno-77-s", "pfy-suv-bellafru-vicuna-reno-77-m", "pfy-suv-bellafru-vicuna-reno-77-l", "pfy-suv-bellafru-vicuna-reno-77-xl", "pfy-beauty-mug-std", "pfy-beauty-mug-two-pink", "pfy-beauty-tote", "pfy-beauty-poster-art", "pfy-beauty-poster-type", "pfy-beauty-journal", "pfy-beauty-sticker", "pfy-beauty-tee-white-s", "pfy-beauty-tee-white-m", "pfy-beauty-tee-white-l", "pfy-beauty-tee-white-xl", "pfy-beauty-crew-pink-s", "pfy-beauty-crew-pink-m", "pfy-beauty-crew-pink-l", "pfy-beauty-crew-pink-xl", "pfy-beauty-hoodie-pink-s", "pfy-beauty-hoodie-pink-m", "pfy-beauty-hoodie-pink-l", "pfy-beauty-hoodie-pink-xl"]);
   const PRINTIFY_EU_ORIGINS = new Set(["Germany", "Czech Republic"]);
   function printifyAllowed(item) { return Boolean(item) && PRINTIFY_ALLOW.has(String(item.id)) && PRINTIFY_EU_ORIGINS.has(String(item.origin || "")); }
   /** Customer-facing (Norwegian) names for supplier category values. Per-store overrides: config.catMap. */
@@ -125,6 +125,7 @@
     };
     if (item.printifyProductId) out.printifyProductId = item.printifyProductId;
     if (item.printifyVariantId) out.printifyVariantId = item.printifyVariantId;
+    if (item.printifyProductId && item.size) out.size = String(item.size); /* one card per garment: size is a choice */
     if (item.printfulProductId) out.printfulProductId = item.printfulProductId;
     if (item.gelatoProductUid) out.gelatoProductUid = item.gelatoProductUid;
     if (item.printfulSyncVariantId) out.printfulSyncVariantId = String(item.printfulSyncVariantId);
@@ -205,20 +206,20 @@
     let apiItems = await loadApiProducts(ENDPOINTS[provider] + "?q=" + q, BACKGROUND_SOURCES.includes(provider) ? BACKGROUND_TIMEOUT_MS : SOURCE_TIMEOUT_MS);
     if (provider === "printify") apiItems = apiItems.filter(printifyAllowed); // only the approved EU-printed products
     if (apiItems.length) {
-      return apiItems.map((item, index) => curated({ ...item, provider }, index, category, provider)).filter(item => item.base > 0).slice(0, 50);
+      return apiItems.map((item, index) => curated({ ...item, provider }, index, category, provider)).filter(item => item.base > 0).slice(0, 400);
     }
     // One source may still use curated selected JSON. The others NEVER use *-selected clones.
     if (provider === "printify") {
       const selected = (await loadJson(LOCAL_FILES.printify)).filter(printifyAllowed);
       if (selected.length) {
-        return selected.map((item, index) => curated(item, index, category, provider)).filter(item => item.base > 0).slice(0, 50);
+        return selected.map((item, index) => curated(item, index, category, provider)).filter(item => item.base > 0).slice(0, 400);
       }
       const fallback = (await loadJson(LOCAL_FILES.printifyFallback)).filter(printifyAllowed);
-      return fallback.map((item, index) => curated(item, index, category, provider)).filter(item => item.base > 0).slice(0, 50);
+      return fallback.map((item, index) => curated(item, index, category, provider)).filter(item => item.base > 0).slice(0, 400);
     }
     // Empty local fallback only (never gelato-selected / printful-selected)
     const localItems = await loadJson(LOCAL_FILES[provider]);
-    return localItems.map((item, index) => curated(item, index, category, provider)).filter(item => item.base > 0).slice(0, 50);
+    return localItems.map((item, index) => curated(item, index, category, provider)).filter(item => item.base > 0).slice(0, 400);
   }
 
   /* Cart rendering looks items up with list.find(), so find() on the storefront list also searches every
@@ -270,7 +271,7 @@
   /* Storefront rule (owner, 2026-10-02): every product that has an image is shown. */
   /* 2026-10-31 (sincert): only products with a confirmed certificate are shown. Restore with restaurar_por_sku.py. */
   const NORDIC_CERT_ONLY = true;
-  const NORDIC_CERTIFIED = new Set(["2090313654360891394", "CJLX307718901AZ", "10217832645250252489", "10945739826855285353", "15394044987256052787", "17274682487010894065", "20576335176849192516", "20817930408143847947", "23068456773577440948", "24630394414419539011", "25639924601141209537", "26439526089443980006", "29592648781520973018", "30732204809320370955", "31054612291141160666", "33296314210921499550", "49887184211770802001", "77509838651785518861", "96541015195025441594", "pfy-beauty-crew-pink-l", "pfy-beauty-crew-pink-m", "pfy-beauty-crew-pink-s", "pfy-beauty-crew-pink-xl", "pfy-beauty-hoodie-pink-l", "pfy-beauty-hoodie-pink-m", "pfy-beauty-hoodie-pink-s", "pfy-beauty-hoodie-pink-xl", "pfy-beauty-journal", "pfy-beauty-poster-art", "pfy-beauty-poster-type", "pfy-beauty-sticker", "pfy-beauty-tee-white-l", "pfy-beauty-tee-white-m", "pfy-beauty-tee-white-s", "pfy-beauty-tee-white-xl", "pfy-beauty-tote", "pfy-beauty-mug-std", "pfy-beauty-mug-two-pink"]);
+  const NORDIC_CERTIFIED = new Set(["pfy-suv-bellafru-alpaca-alce-1016", "pfy-suv-bellafru-alpaca-alce-1018", "pfy-suv-bellafru-alpaca-alce-145-s", "pfy-suv-bellafru-alpaca-alce-145-m", "pfy-suv-bellafru-alpaca-alce-145-l", "pfy-suv-bellafru-alpaca-alce-145-xl", "pfy-suv-bellafru-alpaca-alce-443", "pfy-suv-bellafru-alpaca-alce-475", "pfy-suv-bellafru-alpaca-alce-476", "pfy-suv-bellafru-alpaca-alce-49-s", "pfy-suv-bellafru-alpaca-alce-49-m", "pfy-suv-bellafru-alpaca-alce-49-l", "pfy-suv-bellafru-alpaca-alce-49-xl", "pfy-suv-bellafru-alpaca-alce-731", "pfy-suv-bellafru-alpaca-alce-77-s", "pfy-suv-bellafru-alpaca-alce-77-m", "pfy-suv-bellafru-alpaca-alce-77-l", "pfy-suv-bellafru-alpaca-alce-77-xl", "pfy-suv-bellafru-banderas-escandinavas-1016", "pfy-suv-bellafru-banderas-escandinavas-1018", "pfy-suv-bellafru-banderas-escandinavas-145-s", "pfy-suv-bellafru-banderas-escandinavas-145-m", "pfy-suv-bellafru-banderas-escandinavas-145-l", "pfy-suv-bellafru-banderas-escandinavas-145-xl", "pfy-suv-bellafru-banderas-escandinavas-443", "pfy-suv-bellafru-banderas-escandinavas-475", "pfy-suv-bellafru-banderas-escandinavas-476", "pfy-suv-bellafru-banderas-escandinavas-49-s", "pfy-suv-bellafru-banderas-escandinavas-49-m", "pfy-suv-bellafru-banderas-escandinavas-49-l", "pfy-suv-bellafru-banderas-escandinavas-49-xl", "pfy-suv-bellafru-banderas-escandinavas-731", "pfy-suv-bellafru-banderas-escandinavas-77-s", "pfy-suv-bellafru-banderas-escandinavas-77-m", "pfy-suv-bellafru-banderas-escandinavas-77-l", "pfy-suv-bellafru-banderas-escandinavas-77-xl", "pfy-suv-bellafru-navidad-1016", "pfy-suv-bellafru-navidad-1018", "pfy-suv-bellafru-navidad-145-s", "pfy-suv-bellafru-navidad-145-m", "pfy-suv-bellafru-navidad-145-l", "pfy-suv-bellafru-navidad-145-xl", "pfy-suv-bellafru-navidad-443", "pfy-suv-bellafru-navidad-475", "pfy-suv-bellafru-navidad-476", "pfy-suv-bellafru-navidad-49-s", "pfy-suv-bellafru-navidad-49-m", "pfy-suv-bellafru-navidad-49-l", "pfy-suv-bellafru-navidad-49-xl", "pfy-suv-bellafru-navidad-731", "pfy-suv-bellafru-navidad-77-s", "pfy-suv-bellafru-navidad-77-m", "pfy-suv-bellafru-navidad-77-l", "pfy-suv-bellafru-navidad-77-xl", "pfy-suv-bellafru-troll-1016", "pfy-suv-bellafru-troll-1018", "pfy-suv-bellafru-troll-145-s", "pfy-suv-bellafru-troll-145-m", "pfy-suv-bellafru-troll-145-l", "pfy-suv-bellafru-troll-145-xl", "pfy-suv-bellafru-troll-443", "pfy-suv-bellafru-troll-475", "pfy-suv-bellafru-troll-476", "pfy-suv-bellafru-troll-49-s", "pfy-suv-bellafru-troll-49-m", "pfy-suv-bellafru-troll-49-l", "pfy-suv-bellafru-troll-49-xl", "pfy-suv-bellafru-troll-731", "pfy-suv-bellafru-troll-77-s", "pfy-suv-bellafru-troll-77-m", "pfy-suv-bellafru-troll-77-l", "pfy-suv-bellafru-troll-77-xl", "pfy-suv-bellafru-vicuna-reno-1016", "pfy-suv-bellafru-vicuna-reno-1018", "pfy-suv-bellafru-vicuna-reno-145-s", "pfy-suv-bellafru-vicuna-reno-145-m", "pfy-suv-bellafru-vicuna-reno-145-l", "pfy-suv-bellafru-vicuna-reno-145-xl", "pfy-suv-bellafru-vicuna-reno-443", "pfy-suv-bellafru-vicuna-reno-475", "pfy-suv-bellafru-vicuna-reno-476", "pfy-suv-bellafru-vicuna-reno-49-s", "pfy-suv-bellafru-vicuna-reno-49-m", "pfy-suv-bellafru-vicuna-reno-49-l", "pfy-suv-bellafru-vicuna-reno-49-xl", "pfy-suv-bellafru-vicuna-reno-731", "pfy-suv-bellafru-vicuna-reno-77-s", "pfy-suv-bellafru-vicuna-reno-77-m", "pfy-suv-bellafru-vicuna-reno-77-l", "pfy-suv-bellafru-vicuna-reno-77-xl", "2090313654360891394", "CJLX307718901AZ", "10217832645250252489", "10945739826855285353", "15394044987256052787", "17274682487010894065", "20576335176849192516", "20817930408143847947", "23068456773577440948", "24630394414419539011", "25639924601141209537", "26439526089443980006", "29592648781520973018", "30732204809320370955", "31054612291141160666", "33296314210921499550", "49887184211770802001", "77509838651785518861", "96541015195025441594", "pfy-beauty-crew-pink-l", "pfy-beauty-crew-pink-m", "pfy-beauty-crew-pink-s", "pfy-beauty-crew-pink-xl", "pfy-beauty-hoodie-pink-l", "pfy-beauty-hoodie-pink-m", "pfy-beauty-hoodie-pink-s", "pfy-beauty-hoodie-pink-xl", "pfy-beauty-journal", "pfy-beauty-poster-art", "pfy-beauty-poster-type", "pfy-beauty-sticker", "pfy-beauty-tee-white-l", "pfy-beauty-tee-white-m", "pfy-beauty-tee-white-s", "pfy-beauty-tee-white-xl", "pfy-beauty-tote", "pfy-beauty-mug-std", "pfy-beauty-mug-two-pink"]);
   function certified(item) { return !NORDIC_CERT_ONLY || [item.externalId, item.cjPid, item.id, item.sku].some(v => v != null && NORDIC_CERTIFIED.has(String(v))); }
   function storefrontItem() {
     return item => Boolean(item && item.image && certified(item));
@@ -288,6 +289,68 @@
         out.push(item);
       });
     });
+    return groupPrintifySizes(out);
+  }
+
+  /* 2026-12-09 (Willy): one card per Printify garment. Printify rows are one per size (same printifyProductId, own
+     printifyVariantId + signed quote). They are shown as ONE grid card; printify-sizes.js lets the customer choose
+     size (and colour, if the same product has several) and puts the chosen size row itself in the cart, so checkout
+     still sends that size's own variant and quote. The card has no quote of its own and can never be checked out. */
+  const PFY_CARD_BASE = 6000000000000000;
+  function pfyCardId(pid) { let h = 2166136261; const t = String(pid); for (let i = 0; i < t.length; i++) { h ^= t.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; } return PFY_CARD_BASE + h; }
+  function pfySplit(name) {
+    const noSize = String(name || "").replace(/\s+·\s+[^·]+$/, "");
+    const at = noSize.lastIndexOf(" – ");
+    return at > 0 ? { base: noSize.slice(0, at), color: noSize.slice(at + 3), noSize } : { base: noSize, color: "", noSize };
+  }
+  window.nordicPrintifyGroups = {};
+  function groupPrintifySizes(list) {
+    const byPid = new Map();
+    list.forEach(item => {
+      if (item && item.provider === "printify" && item.printifyProductId && item.size) {
+        if (!byPid.has(item.printifyProductId)) byPid.set(item.printifyProductId, []);
+        byPid.get(item.printifyProductId).push(item);
+      }
+    });
+    const groups = {};
+    const cardFor = new Map();
+    byPid.forEach((rows, pid) => {
+      if (rows.length < 2) return;
+      rows.forEach(r => { r.pfsColor = pfySplit(r.name).color; });
+      const colors = [];
+      rows.forEach(r => { if (!colors.includes(r.pfsColor)) colors.push(r.pfsColor); });
+      const first = rows[0];
+      const parts = pfySplit(first.name);
+      const id = pfyCardId(pid);
+      const card = { ...first, id, name: colors.length > 1 ? parts.base : parts.noSize, quote: "", externalId: "pfy-card:" + pid, sku: "", size: "", pfyCard: true };
+      groups[String(id)] = { id, pid, name: card.name, image: first.image, colors, rows };
+      cardFor.set(pid, card);
+    });
+    window.nordicPrintifyGroups = groups;
+    if (!cardFor.size) return list;
+    const out = [];
+    const placed = new Set();
+    list.forEach(item => {
+      const card = item && item.provider === "printify" && item.size ? cardFor.get(item.printifyProductId) : null;
+      if (!card) { out.push(item); return; }
+      if (placed.has(card.id)) return;
+      placed.add(card.id);
+      out.push(card);
+    });
+    /* add(cardId) from any other code path opens the size chooser instead of adding the card. */
+    try {
+      if (typeof add === "function" && !add.pfyWrapped) {
+        const nativeAdd = add;
+        const wrapped = function (id) {
+          if (window.nordicPrintifyGroups[String(id)] && typeof window.nordicOpenSizePicker === "function") return window.nordicOpenSizePicker(id, { mode: "add" });
+          if (window.nordicPrintifyGroups[String(id)]) return; /* never put the card itself in the cart */
+          return nativeAdd.apply(this, arguments);
+        };
+        wrapped.pfyWrapped = true;
+        window.nordicPrintifyNativeAdd = nativeAdd;
+        window.add = wrapped;
+      }
+    } catch (_) {}
     return out;
   }
 
