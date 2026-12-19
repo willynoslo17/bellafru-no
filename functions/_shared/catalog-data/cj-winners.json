@@ -34,6 +34,13 @@
     "manicure set"
   ],
   "pids": [
+    "1568079604899270656",
+    "1392027547117686784",
+    "8268536C-08CD-43B3-9CA5-FD12C55FEC44",
+    "1574295589251198976",
+    "E199FC7F-7261-4AC7-9457-B9D49708D8CE",
+    "1375007945837907968",
+    "1649977525679955968",
     "2090313654360891394",
     "25DEF815-38DA-483E-934A-68D3A7CC6B30",
     "F25DF9B2-5E6B-42C9-85FD-B34D55E39822",
@@ -94,6 +101,83 @@
   "maxUsd": 33.3,
   "exclude": "\\b(usb|electric\\w*|rechargeable|led|leds|smart|automatic|wireless|battery|batteries|charging|charger|bluetooth|gps|camera|fountain|ultrasonic|laser|lamp|lights?|light-up|luminous|glowing|heated|heating|heater|fan|vacuum|inflator|power bank|speaker|sensor|solar|digital|display|remote|motor|timer|humidifier|diffuser|projector|clock|plug|socket|volt|12v|24v)\\b|\\b(cream|serum|oils?|lotion|essence|lipsticks?|lip gloss|lip oil|lip|foundation|concealer|mascara|eyeshadow|eyeliner|toner|cleanser|shampoo|conditioner|gel|wax|glue|adhesive|soap|scrub|tint|balm|spray|liquid|powder|dye|bleach|whitening|tattoo|fragrance|cologne|eau|deodorant|mask|patch|patches|essential|extract|vitamin|collagen|acid|retinol|sunscreen|spf|polish|primer|setting|remover|glitter|false eyelash|lashes|eyelash extension|wig|wigs|hair extension|extensions|men|dog|pet|cat|kids?|children|baby)\\b",
   "products": [
+    {
+      "id": "1568079604899270656",
+      "sku": "CJNS1559897",
+      "name": "Skulderveske for dame",
+      "nameEn": "Shoulder Bags For Women Handbag",
+      "category": "Skjønnhet",
+      "image": "https://cf.cjdropshipping.com/ffc506e6-56ef-4a22-a8c8-16f66587b52b.jpg",
+      "supplierPriceMaxUsd": 7.69,
+      "keyword": "shoulder bag",
+      "description": "Stilren og romslig skulderveske med klassisk form som passer like godt til hverdag som til kveld."
+    },
+    {
+      "id": "1392027547117686784",
+      "sku": "CJNS1123424",
+      "name": "Kort skinnlommebok i klassisk stil",
+      "nameEn": "Men Wallets Luxury Horse Leather Wallet Leather Short Wallet Men'S Leather Wallet",
+      "category": "Skjønnhet",
+      "image": "https://cf.cjdropshipping.com/1620719983357.jpg",
+      "supplierPriceMaxUsd": 7.83,
+      "keyword": "leather wallet",
+      "description": "Kompakt og tidløs lommebok i skinn med god plass til kort og sedler uten å ta plass i lommen."
+    },
+    {
+      "id": "8268536C-08CD-43B3-9CA5-FD12C55FEC44",
+      "sku": "CJBHNSNS18349",
+      "name": "Stilren ryggsekk for dame",
+      "nameEn": "Fashion backpack backpack women bag",
+      "category": "Skjønnhet",
+      "image": "https://cf.cjdropshipping.com/15951744/1483473697179.jpg",
+      "supplierPriceMaxUsd": 8.6,
+      "keyword": "fashion backpack",
+      "description": "Moderne og praktisk hverdagsryggsekk med smarte rom til jobb, skole og byturer."
+    },
+    {
+      "id": "1574295589251198976",
+      "sku": "CJBN1572790",
+      "name": "Strikket lue i vintage-stil",
+      "nameEn": "Vintage Knitted Melon Skin Warm Beanie",
+      "category": "Skjønnhet",
+      "image": "https://cf.cjdropshipping.com/98c1457b-02f1-4456-90d1-5925cd99ad25.jpg",
+      "supplierPriceMaxUsd": 4.87,
+      "keyword": "knitted beanie",
+      "description": "Myk og varm ribbestrikket lue med tidløs passform for kjølige dager."
+    },
+    {
+      "id": "E199FC7F-7261-4AC7-9457-B9D49708D8CE",
+      "sku": "CJNSFJWJ00147",
+      "name": "Strikket rutete skjerf",
+      "nameEn": "Plaid men scarf knitted scarf",
+      "category": "Skjønnhet",
+      "image": "https://cf.cjdropshipping.com/20200716/675651977811.jpg",
+      "supplierPriceMaxUsd": 3.28,
+      "keyword": "knitted scarf",
+      "description": "Mykt og lunt rutete skjerf som varmer godt og løfter vinterantrekket."
+    },
+    {
+      "id": "1375007945837907968",
+      "sku": "CJPD1055030",
+      "name": "Klassisk skinnbelte med spenne",
+      "nameEn": "Leather Cowskin Vintage Jean Belt Pin Buckle Simple Men's Belt Wide",
+      "category": "Skjønnhet",
+      "image": "https://cf.cjdropshipping.com/1616662159884.jpg",
+      "supplierPriceMaxUsd": 3.47,
+      "keyword": "leather belt",
+      "description": "Slitesterkt belte i kuskinn med tidløs metallspenne – passer perfekt til jeans og bukser."
+    },
+    {
+      "id": "1649977525679955968",
+      "sku": "CJST1741802",
+      "name": "Hårklemme med plumeriablomst",
+      "nameEn": "Muweordy Plumeria Hair Clips Flower Hair Clip Trendy Hair Claw Clip Popular Hair Catch Korean Hair Accessories For Women",
+      "category": "Skjønnhet",
+      "image": "https://cf.cjdropshipping.com/eea5bfb2-384f-4142-b77e-57b1089676ad.jpg",
+      "supplierPriceMaxUsd": 2.01,
+      "keyword": "hair clip",
+      "description": "Trendy hårklype med dekorativ plumeriablomst som holder håret pent på plass hele dagen."
+    },
     {
       "id": "25DEF815-38DA-483E-934A-68D3A7CC6B30",
       "sku": "CJBJHZHZ00314",
@@ -451,7 +535,7 @@
       "nameEn": "Makeup mirror",
       "category": "Skjønnhet",
       "image": "https://cf.cjdropshipping.com/203009/991994964419.jpg",
-      "supplierPriceMaxUsd": 7.0,
+      "supplierPriceMaxUsd": 7,
       "keyword": "makeup mirror"
     },
     {
@@ -531,7 +615,7 @@
       "nameEn": "32 black wood color rayon makeup brush professional makeup brush set",
       "category": "Skjønnhet",
       "image": "https://cf.cjdropshipping.com/2043/2461477698830.png",
-      "supplierPriceMaxUsd": 7.0,
+      "supplierPriceMaxUsd": 7,
       "keyword": "makeup brush set"
     },
     {
